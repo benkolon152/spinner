@@ -16,7 +16,12 @@ function App() {
   }
 
   const handleTimeoutClick = () => {
-
+    timeout(2000)
+    .then(result=> {
+      console.log('timeout result', result)
+    })
+    .catch(console.warn)
+    .finally(()=>{})
   }
 
   return (
